@@ -4,7 +4,7 @@ This project makes use of a simple GPS module and LCD screen to display real tim
 
 
 
-#Parts
+# Parts
 
 Parts used for this project are listed below.  The exact GPS module is not crucial as long as the chosen module has RX and TX ports that use TTL.
 
