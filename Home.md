@@ -4,6 +4,10 @@ This project makes use of a simple GPS module and LCD screen to display real tim
 
 https://www.youtube.com/watch?v=hd1Xk_ka1Hs
 
+Here is another link to a folder full of pictures and a short presentation on GPS modules
+
+https://drive.google.com/open?id=1LuuNtoZc-LLYG1wqKTmnh_pZ5F5g1DGe
+
 # Parts
 
 Parts used for this project are listed below.  The exact GPS module is not crucial as long as the chosen module has RX and TX ports that use TTL.
